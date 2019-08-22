@@ -8,8 +8,8 @@
 
 ![Menu](https://www.mobygames.com/images/shots/l/252831-battleship-commodore-64-screenshot-options.png)
 
-**Options** <br/>
-
+**Game over**<br/>
+![](https://www.mobygames.com/images/shots/l/252842-battleship-commodore-64-screenshot-winning-the-game.png)
 
 **In-game**<br/>
 ![](https://www.mobygames.com/images/shots/l/252833-battleship-commodore-64-screenshot-when-a-piece-turns-green.png)
@@ -19,5 +19,6 @@
 
 **High-score**<br/>
 ![](http://photos.1highscore.com/Thrust-Commodore-64-s80914-20190228105628.jpg)
-**Closing credits**
 
+**Closing credits**<br/>
+![](https://i.ytimg.com/vi/-Vhl56V2fjQ/maxresdefault.jpg)
