@@ -1,19 +1,23 @@
-# UI Images
+This page list all assets of the game.
+
+## UI Images
+* Intro Screen
+* Game Logo
 * Background 
 
-# Ships Images
+## Ships Images
 * Carrier 
 * Battleship 
 * Cruiser 
 * Destroyer 
 * Submarine 
 
-# Music
+## Music
 * Intro
 * Gameplay
 * Ending Screen
 
-# Sound Effect
+## Sound Effect
 * Shooting
 * Miss 
 * Explosion
