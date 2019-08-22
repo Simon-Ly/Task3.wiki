@@ -1,5 +1,5 @@
 **Screens of the game**
-The purpose of this page is to show how the game will look and flow from the moment the player turns launches the game.
+<p>The purpose of this page is to show how the game will look and flow from the moment the player turns launches the game.</p>
 **Intro Screen** <br/>
 ![Intro](https://www.mobygames.com/images/shots/l/252830-battleship-commodore-64-screenshot-title.png)
 **Main Menu** <br/>
