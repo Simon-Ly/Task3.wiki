@@ -4,6 +4,7 @@ This page list all assets of the game.
 * Intro Screen
 * Game Logo
 * Background 
+* Closing Screen
 
 ## Ships Images
 * Carrier 
