@@ -8,6 +8,8 @@
 
 **Main Menu** <br/>
 <p>The main menu of the game.</p>
+<p>This is where the player can select which type of game they would like to play.
+
 
 ![Menu](https://www.mobygames.com/images/shots/l/252831-battleship-commodore-64-screenshot-options.png)
 
@@ -30,4 +32,6 @@
 ![](http://photos.1highscore.com/Thrust-Commodore-64-s80914-20190228105628.jpg)
 
 **Closing credits**<br/>
+<p>The closing credits of the game</p>
+
 ![](https://i.ytimg.com/vi/-Vhl56V2fjQ/maxresdefault.jpg)
