@@ -1,15 +1,20 @@
-# Ships
-* Carrier Image
-* Battleship Image
-* Cruiser Image
-* Destroyer Image
-* Submarine Image
+# UI Images
+* Background 
+
+# Ships Images
+* Carrier 
+* Battleship 
+* Cruiser 
+* Destroyer 
+* Submarine 
 
 # Music
-* Intro Music
-* Gameplay Music
-* Ending Screen Music
+* Intro
+* Gameplay
+* Ending Screen
 
 # Sound Effect
-* Explosion 
-* 
+* Shooting
+* Miss 
+* Explosion
+* UI selection 
